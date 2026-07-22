@@ -52,19 +52,19 @@
 
 # 
 
-- citation: "Junpeng Zhou^, Keyao Zhu^, Xiaoqian Huang, Jinqi Yuan, <u>Yumei Li#</u>. A comprehensive toolkit for analyzing cell-free DNA genomic sequencing data in liquid biopsy'. *iScience*"
+- citation: "Junpeng Zhou^, Keyao Zhu^, Xiaoqian Huang, Jinqi Yuan, <u>Yumei Li#</u>. A comprehensive toolkit for analyzing cell-free DNA genomic sequencing data in liquid biopsy. *iScience*"
   date: '2026'
   image: '/static/img/pub/iScience.gif'
   pmid: '42111187'
   pdf: 'https://www.cell.com/cms/10.1016/j.isci.2026.115829/attachment/c00e59a3-59ca-42ae-866d-dd4a921d3e81/mmc1.pdf'
 
-- citation: "Tongyue Sun^, Jinqi Yuan^, Yacheng Zhu, Jingqi Li, Shen Yang, Junpeng Zhou, Xinzhou Ge, Susu Qu, Wei Li#, Jingyi Jessica Li#, <u>Yumei Li#</u>. Systematic evaluation of methylation-based cell type deconvolution methods for plasma cell-free DNA'. *Genome Biology*"
+- citation: "Tongyue Sun^, Jinqi Yuan^, Yacheng Zhu, Jingqi Li, Shen Yang, Junpeng Zhou, Xinzhou Ge, Susu Qu, Wei Li#, Jingyi Jessica Li#, <u>Yumei Li#</u>. Systematic evaluation of methylation-based cell type deconvolution methods for plasma cell-free DNA. *Genome Biology*"
   date: '2024'
   image: '/static/img/pub/GenomeBiology.png'
   pmid: '39702273'
   pdf: 'https://genomebiology.biomedcentral.com/counter/pdf/10.1186/s13059-024-03456-8.pdf'
 
-- citation: "Xinzhou Ge^, <u>Yumei Li^</u>, Wei Li#, Jingyi Jessica Li#. Response to 'Neglecting normalization impact in semi-synthetic RNA-seq data simulation generates artificial false positives' and 'Winsorization greatly reduces false positives by popular differential expression methods when analyzing human population samples'. *Genome Biology*"
+- citation: "Xinzhou Ge^, <u>Yumei Li^</u>, Wei Li#, Jingyi Jessica Li#. Response to 'Neglecting normalization impact in semi-synthetic RNA-seq data simulation generates artificial false positives' and 'Winsorization greatly reduces false positives by popular differential expression methods when analyzing human population samples. *Genome Biology*"
   date: '2024'
   image: '/static/img/pub/GenomeBiology.png'
   #pmid: ''
