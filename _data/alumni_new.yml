@@ -26,24 +26,25 @@
     email: 2030416004@stu.suda.edu.cn
     description: "I am Zhu Yacheng, graduated from the Bioinformatics Department of Soochow University., from Dongtai, Jiangsu Province.  I joined Professor Li’s team in July 2023 and I have participated in some specific projects. I’m interested in noninvasive diagnosis of disease, looking forward to finding meaningful information from sequencing data to guide the diagnosis, treatment and the prevention of various complex diseases."
 
-- name: Jingqi Li
-  image: /static/img/mem_img/jingqili2.jpg
-  # pronouns: she/her/hers
-  position: M.S. Alumni (2023.9-2026.6)
-  email: 20234221033@stu.suda.edu.cn
-  description: "Jingqi Li is a master's student at LYM Lab (2023-present), working on processing data and expanding the lab's computational resources. She's interested in the application of high-throughput sequencing technology in the field of genetics and reproduction. Jingqi Li obtained her bachelor's degree from Suzhou University of Science and Technology, majoring in Biotechnology."
+  - name: Keyao Zhu
+    image: /static/img/mem_img/keyaozhu.jpg
+    # pronouns: she/her/hers
+    position: Visiting Student
+    email: 2130408024@stu.suda.edu.cn
+    description: "Currently, I am an undergraduate student at Bioinformatics Pasteurien College, Suzhou Medical College, Soochow University.       \nMy research interests include Understanding gene regulation in cancer biology from epigenetic and transcriptomic perspectives, 
+    Computational Systems Biology, and Deep Learning in the Life Sciences.                                                        \n**Awards:**       \nFirst Prize of 2022 National College Students Mathematical Modeling Competition in Jiangsu Province.       \n2023 American Undergraduate Mathematical Modeling Contest Meritorious Winner."
 
-- name: Junpeng Zhou
-  image: /static/img/mem_img/junpengzhou.jpg
-  # pronouns: she/her/hers
-  position: M.S. Alumni (2023.9-2026.6)
-  email: 20234221006@stu.suda.edu.cn
-  description: "Junpeng Zhou comes from Jiangsu, and he obtained his bachelor's degree from Xuzhou Medical University. Currently, he is pursuing a master's degree at the LYM Lab, where he aspires to learn more about bioinformatics and epigenetics. During his free time, he enjoys running and listening to music. He is a big fan of Taylor Swift and Ed Sheeran."
+  - name: Jingqi Li
+    image: /static/img/mem_img/jingqili2.jpg
+    # pronouns: she/her/hers
+    position: M.S. Alumni (2023.9-2026.6)
+    email: 20234221033@stu.suda.edu.cn
+    description: "Jingqi Li is a master's student at LYM Lab (2023-present), working on processing data and expanding the lab's computational resources. She's interested in the application of high-throughput sequencing technology in the field of genetics and reproduction. Jingqi Li obtained her bachelor's degree from Suzhou University of Science and Technology, majoring in Biotechnology."
 
-- name: Keyao Zhu
-  image: /static/img/mem_img/keyaozhu.jpg
-  # pronouns: she/her/hers
-  position: Visiting Student
-  email: 2130408024@stu.suda.edu.cn
-  description: "Currently, I am an undergraduate student at Bioinformatics Pasteurien College, Suzhou Medical College, Soochow University.       \nMy research interests include Understanding gene regulation in cancer biology from epigenetic and transcriptomic perspectives, 
-  Computational Systems Biology, and Deep Learning in the Life Sciences.                                                        \n**Awards:**       \nFirst Prize of 2022 National College Students Mathematical Modeling Competition in Jiangsu Province.       \n2023 American Undergraduate Mathematical Modeling Contest Meritorious Winner."
+  - name: Junpeng Zhou
+    image: /static/img/mem_img/junpengzhou.jpg
+    # pronouns: she/her/hers
+    position: M.S. Alumni (2023.9-2026.6)
+    email: 20234221006@stu.suda.edu.cn
+    description: "Junpeng Zhou comes from Jiangsu, and he obtained his bachelor's degree from Xuzhou Medical University. Currently, he is pursuing a master's degree at the LYM Lab, where he aspires to learn more about bioinformatics and epigenetics. During his free time, he enjoys running and listening to music. He is a big fan of Taylor Swift and Ed Sheeran."
+
