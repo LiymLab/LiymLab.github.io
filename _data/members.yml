@@ -49,6 +49,26 @@
   email: 20244221082@stu.suda.edu.cn
   description: "Shen Yang, from Shandong Province. He would like to learn more skills and knowledge in the field of bioinformatics. He hopes to be proficient in computer languages and biology in the future."
 
+- name: Yuyang Zhang
+  image: /static/img/mem_img/zyy.jpg
+  # pronouns: she/her/hers
+  position: Master's student
+  email: 20254221055@stu.suda.edu.cn
+  description: "Yuyang Zhang is a master’s student at LYM Lab since 2025. He obtained his bachelor's degree from the Bioinformatics Department of Soochow University. He came from Huai’an, JiangSu province, with a focus on learning more of epigenetics. "
+
+- name: Chenqi Han
+  image: /static/img/mem_img/hcq.jpg
+  # pronouns: she/her/hers
+  position: Master's student
+  email: 20264221004@stu.suda.edu.cn
+  description: "Chenqi Han is a master's student at LYM Laboratory (2026-present) and graduated from the Department of Agriculture, Henan University of Science and Technology with a bachelor's degree. She is from Anyang, Henan Province, and is currently studying diligently under the guidance of Professor Li, with the hope of enhancing her scientific research abilities."
+
+- name: Jialuo Ye
+  image: /static/img/mem_img/yjl.jpg
+  # pronouns: she/her/hers
+  position: Master's student
+  email: 20264221001@stu.suda.edu.cn
+  description: "Jialuo Ye, from Hunan Province, is a master's student (enrolled in 2026) and a graduate of Soochow University's Bioinformatics program. He is currently committed to deepening his expertise in bioinformatics."
 
 
 
