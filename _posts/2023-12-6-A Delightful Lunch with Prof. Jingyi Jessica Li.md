@@ -8,4 +8,4 @@ Today was a truly special day at our lab! Prof. Jingyi Jessica Li joined us for 
 
 Thank you, Prof. Li, for taking the time to visit us and share your wisdom. Your visit was truly a highlight of our lab's journey, and we are all grateful for the opportunity to learn from you!
 
-<img src="/static/img/news/lunch_with_jessica.jpg" alt="Congratulations!" class="img-responsive">
+
