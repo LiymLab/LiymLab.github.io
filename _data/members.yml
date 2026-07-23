@@ -20,27 +20,21 @@
   
   
   09/2010-07/2014	      \nB.S. in Biological Science,  \nCollege of Life Sciences,  \nNankai University"
+
   
 - name: Xiaoqian Huang
   image: /static/img/mem_img/hxq.png
   position: Ph.D student
-  email: 20244021002 [AT] stu.suda.edu.cn
+  email: 20244021002@stu.suda.edu.cn
   description: "Xiaoqian Huang, a Ph.D. student (Class of 2024) at the LYM Lab. Her research interests include epigenomics and single-cell omics, with an educational background in probability theory and mathematical statistics. Under the guidance of Professor Li, she is committed to better employing bioinformatics methods to integrate high-throughput, multi-omics data for bioinformatics analysis research."
-  
-- name: Jingqi Li
-  image: /static/img/mem_img/jingqili2.jpg
-  # pronouns: she/her/hers
-  position: Master's student
-  email: 20234221033 [AT] stu.suda.edu.cn
-  description: "Jingqi Li is a master's student at LYM Lab (2023-present), working on processing data and expanding the lab's computational resources. She's interested in the application of high-throughput sequencing technology in the field of genetics and reproduction. Jingqi Li obtained her bachelor's degree from Suzhou University of Science and Technology, majoring in Biotechnology."
 
-- name: Junpeng Zhou
-  image: /static/img/mem_img/junpengzhou.jpg
-  # pronouns: she/her/hers
-  position: Master's student
-  email: 20234221006 [AT] stu.suda.edu.cn
-  description: "Junpeng Zhou comes from Jiangsu, and he obtained his bachelor's degree from Xuzhou Medical University. Currently, he is pursuing a master's degree at the LYM Lab, where he aspires to learn more about bioinformatics and epigenetics. During his free time, he enjoys running and listening to music. He is a big fan of Taylor Swift and Ed Sheeran."
- 
+- name: FAN Qian
+  image: /static/img/mem_img/qf.jpg
+  position: Ph.D student
+  email: 20264021001@stu.suda.edu.cn
+  description: "FAN Qian, a Ph.D. student (Class of 2026) at the LYM Lab. Previous studies have primarily focused on post-transcriptional regulation. Ashtanga practitioner."
+
+
 - name: Jinqi Yuan
   image: /static/img/mem_img/jinqiyuan.jpg
   # pronouns: she/her/hers
@@ -55,13 +49,26 @@
   email: 20244221082 [AT] stu.suda.edu.cn
   description: "Shen Yang, from Shandong Province. He would like to learn more skills and knowledge in the field of bioinformatics. He hopes to be proficient in computer languages and biology in the future."
 
-- name: Keyao Zhu
-  image: /static/img/mem_img/keyaozhu.jpg
+- name: Yuyang Zhang
+  image: /static/img/mem_img/zyy.jpg
   # pronouns: she/her/hers
-  position: Visiting Student
-  email: 2130408024 [AT] stu.suda.edu.cn
-  description: "Currently, I am an undergraduate student at Bioinformatics Pasteurien College, Suzhou Medical College, Soochow University.       \nMy research interests include Understanding gene regulation in cancer biology from epigenetic and transcriptomic perspectives, 
-  Computational Systems Biology, and Deep Learning in the Life Sciences.                                                        \n**Awards:**       \nFirst Prize of 2022 National College Students Mathematical Modeling Competition in Jiangsu Province.       \n2023 American Undergraduate Mathematical Modeling Contest Meritorious Winner."
+  position: Master's student
+  email: 20254221055 [AT] stu.suda.edu.cn
+  description: "Yuyang Zhang is a master’s student at LYM Lab since 2025. He obtained his bachelor's degree from the Bioinformatics Department of Soochow University. He came from Huai’an, JiangSu province, with a focus on learning more of epigenetics. "
+
+- name: Chenqi Han
+  image: /static/img/mem_img/hcq.jpg
+  # pronouns: she/her/hers
+  position: Master's student
+  email: 20264221004 [AT] stu.suda.edu.cn
+  description: "Chenqi Han is a master's student at LYM Laboratory (2026-present) and graduated from the Department of Agriculture, Henan University of Science and Technology with a bachelor's degree. She is from Anyang, Henan Province, and is currently studying diligently under the guidance of Professor Li, with the hope of enhancing her scientific research abilities."
+
+- name: Jialuo Ye
+  image: /static/img/mem_img/yjl.jpg
+  # pronouns: she/her/hers
+  position: Master's student
+  email: 20264221001  [AT] stu.suda.edu.cn
+  description: "Jialuo Ye, from Hunan Province, is a master's student (enrolled in 2026) and a graduate of Soochow University's Bioinformatics program. He is currently committed to deepening his expertise in bioinformatics."
 
 
 
