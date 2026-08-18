@@ -14,10 +14,13 @@ Our research focuses on epigenomics and bioinformatics, with an emphasis on unde
 Our research directions include: 
 
 (1) Nucleosome Biology and Epigenetic Regulation
+
 Investigating nucleosome organization and epigenetic regulation to understand their roles in fundamental biological processes and disease development.
 
 (2) Cell-free DNA Epigenomics and Liquid Biopsy
+
 Characterizing epigenetic and fragmentomic features of cell-free DNA and developing non-invasive approaches for disease detection, molecular characterization, and tissue-of-origin analysis.
 
 (3) Computational Epigenomics and Multi-omics Methodology
+
 Developing and evaluating computational methods for the processing, analysis, and integration of epigenomic and multi-omics data.
