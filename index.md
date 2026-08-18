@@ -6,7 +6,7 @@ group: home
 
 ## Welcome to the LYM Lab!
 
-We are part of the Department of Bioinformatics at [Soochow University](https://www.suda.edu.cn/).
+We are part of the Department of Medical Systems Biology at [Soochow University](https://www.suda.edu.cn/).
 
 Our research focuses on epigenomics and bioinformatics, with an emphasis on understanding the roles of epigenetic regulation in fundamental biological processes and disease. We develop and apply computational and multi-omics approaches to characterize epigenetic landscapes, investigate their functional and disease relevance, and translate epigenomic features into biomarkers for disease detection and precision medicine.
 
