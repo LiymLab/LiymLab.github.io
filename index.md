@@ -8,13 +8,16 @@ group: home
 
 We are part of the Department of Bioinformatics at [Soochow University](https://www.suda.edu.cn/).
 
-Our research is focused on transcriptomics and epigenomics. We are particularly interested in using and developing bioinformatic methods to investigate the functions of epigenetic regulation in both basic biological processes and the development of diseases.
+Our research focuses on epigenomics and bioinformatics, with an emphasis on understanding the roles of epigenetic regulation in fundamental biological processes and disease. We develop and apply computational and multi-omics approaches to characterize epigenetic landscapes, investigate their functional and disease relevance, and translate epigenomic features into biomarkers for disease detection and precision medicine.
 
 
 Our research directions include: 
 
-(1) Studying the function of nucleosome-related epigenetic regulations in fundamental biological processes and disease development; 
+(1) Nucleosome Biology and Epigenetic Regulation
+Investigating nucleosome organization and epigenetic regulation to understand their roles in fundamental biological processes and disease development.
 
-(2) Developing non-invasive diagnostic methods for cancer based on cell-free DNA in blood and other body fluids; 
+(2) Cell-free DNA Epigenomics and Liquid Biopsy
+Characterizing epigenetic and fragmentomic features of cell-free DNA and developing non-invasive approaches for disease detection, molecular characterization, and tissue-of-origin analysis.
 
-(3) Evaluation and development of multi-omics data processing and analysis algorithms.
+(3) Computational Epigenomics and Multi-omics Methodology
+Developing and evaluating computational methods for the processing, analysis, and integration of epigenomic and multi-omics data.
