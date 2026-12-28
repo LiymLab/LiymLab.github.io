@@ -8,19 +8,16 @@ group: home
 
 We are part of the Department of Medical Systems Biology at [Soochow University](https://www.suda.edu.cn/).
 
-Our research focuses on epigenomics and bioinformatics, with an emphasis on understanding the roles of epigenetic regulation in fundamental biological processes and disease. We develop and apply computational and multi-omics approaches to characterize epigenetic landscapes, investigate their functional and disease relevance, and translate epigenomic features into biomarkers for disease detection and precision medicine.
+Our research research integrates bioinformatics approaches with high-throughput multi-omics data to elucidate disease mechanisms and discover biomarkers for precision diagnosis, with findings published in *PNAS, Molecular Cell, Circulation Research, Genome Biology, Genome Medicine*, and other leading international journals.
 
 
 Our research directions include: 
 
-(1) Nucleosome Biology and Epigenetic Regulation
+**(1) Discovery of non-invasive diagnostic biomarkers based on cell-free nucleic acids (cfDNA, cfRNA, etc.)**
+Focusing on DNA methylation, nucleosome footprinting, and RNA expression features of cell-free nucleic acids in plasma, platelets, and other body fluids, we develop methods for tissue-of-origin tracing and establish biomarker panels for early screening, diagnosis, and disease monitoring.
 
-Investigating nucleosome organization and epigenetic regulation to understand their roles in fundamental biological processes and disease development.
+**(2) Population-scale epigenomics**
+By integrating large-scale multi-omics data from population cohorts, we investigate the distribution of epigenetic features across populations and their associations with disease onset and progression as well as individual traits.
 
-(2) Cell-free DNA Epigenomics and Liquid Biopsy
-
-Characterizing epigenetic and fragmentomic features of cell-free DNA and developing non-invasive approaches for disease detection, molecular characterization, and tissue-of-origin analysis.
-
-(3) Computational Epigenomics and Multi-omics Methodology
-
-Developing and evaluating computational methods for the processing, analysis, and integration of epigenomic and multi-omics data.
+**(3) Evaluation and development of algorithms for multi-omics data processing and analysis**
+Aiming at the low input and high background noise characteristics of liquid biopsy data such as cfDNA/cfRNA, we develop novel computational algorithms and systematically evaluate and optimize existing analytical methods.
